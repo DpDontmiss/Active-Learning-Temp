@@ -1,6 +1,6 @@
 # Synthetic dataset generator for materials
-# NOTE: This generates synthetic data for testing. In production, you'd load real data
-# from sources like Materials Project (materialsproject.org) or other materials databases
+# This generates synthetic data for testing. In production, we load real data
+
 
 import numpy as np
 import torch
